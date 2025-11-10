@@ -1,0 +1,44 @@
+body{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+h1{
+    margin-bottom: 15px;
+}
+#semaforo{
+    width: 150px;
+    background-color: #222;
+    padding: 50px;
+    margin: 0 auto 200px auto;
+    border-radius: 20px;
+}
+.luz{
+    width: 120px;
+    height: 120px;
+    margin: 35px auto;
+    border-radius: 50%;
+    background-color: #444;
+    transition: background-color 0.3s;
+}
+#botoes button{
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 25px;
+}
+/* Cor do Botão*/
+#btnVermelho{background-color: #ff4c4c;}
+#btnAmarelo{background-color: #eeff00;}
+#btnVerde{background-color: #2cf703;}
+#btnAutomático{background-color: #ccc;}
+#btnParar{background-color: #ffbb00;}
+
+/* estilo das luzes acesas*/
+
+
+.acesa.vermelha{background-color: red;}
+.acesa.amarelo{background-color: yellow;}
+.acesa.verde{background-color: green;}
